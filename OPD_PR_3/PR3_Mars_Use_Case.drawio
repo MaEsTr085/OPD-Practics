@@ -1,0 +1,239 @@
+<mxfile host="app.diagrams.net" pages="3">
+  <diagram name="Посетитель и авторизованный пользователь" id="0">
+    <mxGraphModel dx="1782" dy="1090" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="frame" parent="1" style="shape=umlFrame;pointerEvents=0;width=340;height=40;html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=14;strokeColor=#000000;fillColor=none;fontColor=#000000;strokeWidth=2;" value="Картографический сервис для изучения Марса" vertex="1">
+          <mxGeometry height="990" width="850" x="180" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=14;strokeColor=#000000;fillColor=none;fontColor=#000000;strokeWidth=2;" value="Посетитель&lt;br&gt;(исследователь)" vertex="1">
+          <mxGeometry height="65" width="40" x="65" y="315" as="geometry" />
+        </mxCell>
+        <mxCell id="u" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=14;strokeColor=#000000;fillColor=none;fontColor=#000000;strokeWidth=2;" value="Авторизованный&lt;br&gt;пользователь" vertex="1">
+          <mxGeometry height="65" width="40" x="65" y="810" as="geometry" />
+        </mxCell>
+        <mxCell id="UC-1" parent="1" style="ellipse;html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=14;strokeColor=#000000;fillColor=none;fontColor=#000000;strokeWidth=2;" value="UC-1&lt;br&gt;Просмотр интерактивной карты" vertex="1">
+          <mxGeometry height="76" width="190" x="240" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=12;labelBackgroundColor=#ffffff;endArrow=none;strokeWidth=2;" target="UC-1" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="200" y="320" />
+              <mxPoint x="200" y="138" />
+            </Array>
+            <mxPoint x="110" y="320" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="UC-2" parent="1" style="ellipse;html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=14;strokeColor=#000000;fillColor=none;fontColor=#000000;strokeWidth=2;" value="UC-2&lt;br&gt;Поиск объекта Марса" vertex="1">
+          <mxGeometry height="76" width="190" x="240" y="292" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=12;labelBackgroundColor=#ffffff;endArrow=none;strokeWidth=2;" target="UC-2" value="">
+          <mxGeometry relative="1" x="0.0455" as="geometry">
+            <mxPoint x="110" y="330" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="UC-3" parent="1" style="ellipse;html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=14;strokeColor=#000000;fillColor=none;fontColor=#000000;strokeWidth=2;" value="UC-3&lt;br&gt;Просмотр справки об объекте" vertex="1">
+          <mxGeometry height="76" width="190" x="240" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=12;labelBackgroundColor=#ffffff;endArrow=none;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeWidth=2;" target="UC-3" value="">
+          <mxGeometry relative="1" x="-0.2116" as="geometry">
+            <Array as="points">
+              <mxPoint x="230" y="340" />
+              <mxPoint x="230" y="450" />
+              <mxPoint x="335" y="450" />
+            </Array>
+            <mxPoint x="110" y="340" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="UC-4" parent="1" style="ellipse;html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=14;strokeColor=#000000;fillColor=none;fontColor=#000000;strokeWidth=2;" value="UC-4&lt;br&gt;Перемещение к объекту на карте" vertex="1">
+          <mxGeometry height="76" width="190" x="240" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="e13" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=12;labelBackgroundColor=#ffffff;endArrow=none;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=2;" target="UC-4" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="220" y="350" />
+              <mxPoint x="220" y="638" />
+            </Array>
+            <mxPoint x="110" y="350" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="UC-5" parent="1" style="ellipse;html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=14;strokeColor=#000000;fillColor=none;fontColor=#000000;strokeWidth=2;" value="UC-5&lt;br&gt;Измерение расстояния" vertex="1">
+          <mxGeometry height="76" width="190" x="240" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="e15" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=12;labelBackgroundColor=#ffffff;endArrow=none;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=2;" target="UC-5" value="">
+          <mxGeometry relative="1" x="-0.0314" as="geometry">
+            <Array as="points">
+              <mxPoint x="210" y="360" />
+              <mxPoint x="210" y="778" />
+            </Array>
+            <mxPoint x="110" y="360" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="UC-6" parent="1" style="ellipse;html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=14;strokeColor=#000000;fillColor=none;fontColor=#000000;strokeWidth=2;" value="UC-6&lt;br&gt;Создание скриншота" vertex="1">
+          <mxGeometry height="76" width="190" x="240" y="880" as="geometry" />
+        </mxCell>
+        <mxCell id="e17" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=12;labelBackgroundColor=#ffffff;endArrow=none;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=2;" target="UC-6" value="">
+          <mxGeometry relative="1" x="-0.0413" as="geometry">
+            <Array as="points">
+              <mxPoint x="200" y="370" />
+              <mxPoint x="200" y="918" />
+            </Array>
+            <mxPoint x="110" y="370" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="UC-1.1" parent="1" style="ellipse;html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=14;strokeColor=#000000;fillColor=none;fontColor=#000000;strokeWidth=2;" value="UC-1.1&lt;br&gt;Получение тайлов и метаданных" vertex="1">
+          <mxGeometry height="76" width="190" x="780" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="e19" edge="1" parent="1" source="UC-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=12;labelBackgroundColor=none;dashed=1;endArrow=open;endFill=0;strokeWidth=2;" target="UC-1.1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e20" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=12;labelBackgroundColor=#ffffff;endArrow=none;strokeWidth=2;" target="UC-1.1" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1050" y="138" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="UC-2.1" parent="1" style="ellipse;html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=14;strokeColor=#000000;fillColor=none;fontColor=#000000;strokeWidth=2;" value="UC-2.1&lt;br&gt;Определение типа поиска" vertex="1">
+          <mxGeometry height="76" width="190" x="780" y="292" as="geometry" />
+        </mxCell>
+        <mxCell id="e22" edge="1" parent="1" source="UC-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=12;labelBackgroundColor=none;dashed=1;endArrow=open;endFill=0;strokeWidth=2;" target="UC-2.1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="UC-3.1" parent="1" style="ellipse;html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=14;strokeColor=#000000;fillColor=none;fontColor=#000000;strokeWidth=2;" value="UC-3.1&lt;br&gt;Управление избранными объектами" vertex="1">
+          <mxGeometry height="76" width="190" x="780" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="e24" edge="1" parent="1" source="u" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=12;labelBackgroundColor=none;endArrow=none;entryX=1;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=2;" target="UC-3.1" value="">
+          <mxGeometry relative="1" x="-0.161" as="geometry">
+            <Array as="points">
+              <mxPoint x="145" y="840" />
+              <mxPoint x="145" y="980" />
+              <mxPoint x="1000" y="980" />
+              <mxPoint x="1000" y="498" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e25" edge="1" parent="1" source="UC-3.1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=12;labelBackgroundColor=none;dashed=1;endArrow=open;endFill=0;strokeWidth=2;" target="UC-3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="UC-5.1" parent="1" style="ellipse;html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=14;strokeColor=#000000;fillColor=none;fontColor=#000000;strokeWidth=2;" value="UC-5.1&lt;br&gt;Проверка координат точек" vertex="1">
+          <mxGeometry height="76" width="190" x="780" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="e27" edge="1" parent="1" source="UC-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=12;labelBackgroundColor=#ffffff;dashed=1;endArrow=open;endFill=0;strokeWidth=2;" target="UC-5.1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e28" edge="1" parent="1" source="UC-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=12;labelBackgroundColor=none;dashed=1;endArrow=open;endFill=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;strokeWidth=2;" target="UC-3" value="">
+          <mxGeometry relative="1" x="0.2324" as="geometry" />
+        </mxCell>
+        <mxCell id="e29" edge="1" parent="1" source="u" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=12;labelBackgroundColor=#ffffff;endArrow=block;endFill=0;strokeWidth=2;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="85" y="430" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="idTdVn01OG08lg77Mu1D-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=#000000;fontStyle=0;labelBackgroundColor=none;strokeWidth=2;" value="&lt;span style=&quot;white-space: nowrap;&quot;&gt;«extend»&lt;/span&gt;&lt;br style=&quot;white-space: nowrap;&quot;&gt;&lt;span style=&quot;white-space: nowrap;&quot;&gt;[нажата кнопка перехода]&lt;/span&gt;&lt;br style=&quot;white-space: nowrap;&quot;&gt;&lt;span style=&quot;white-space: nowrap;&quot;&gt;(просмотр справки)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="340" y="553" as="geometry" />
+        </mxCell>
+        <mxCell id="idTdVn01OG08lg77Mu1D-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=#000000;fontStyle=0;labelBackgroundColor=none;strokeWidth=2;" value="&lt;span style=&quot;white-space: nowrap;&quot;&gt;«extend»&lt;/span&gt;&lt;br style=&quot;white-space: nowrap;&quot;&gt;&lt;span style=&quot;white-space: nowrap;&quot;&gt;[пользователь авторизован и выбрал добавление]&lt;/span&gt;&lt;br style=&quot;white-space: nowrap;&quot;&gt;&lt;span style=&quot;white-space: nowrap;&quot;&gt;(просмотр справки)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="575" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="idTdVn01OG08lg77Mu1D-5" parent="1" style="ellipse;shape=cloud;whiteSpace=wrap;html=1;align=center;fillColor=none;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="60" width="100" x="1050" y="108" as="geometry" />
+        </mxCell>
+        <mxCell id="idTdVn01OG08lg77Mu1D-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;autosize=1;resizable=0;fontFamily=Helvetica;fontSize=12;fontColor=#000000;fontStyle=0;labelBackgroundColor=none;strokeWidth=2;" value="&lt;span&gt;«system»&lt;/span&gt;&lt;br&gt;&lt;span&gt;Внешний геосервис&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50" width="150" x="1025" y="168" as="geometry" />
+        </mxCell>
+        <mxCell id="s1L3LmQ3Qs7teDEYkIoU-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;autosize=1;resizable=0;fontFamily=Helvetica;fontSize=12;fontColor=#000000;fontStyle=0;labelBackgroundColor=none;strokeWidth=2;" value="&lt;span style=&quot;white-space: nowrap;&quot;&gt;«include»&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="70" x="570" y="138" as="geometry" />
+        </mxCell>
+        <mxCell id="s1L3LmQ3Qs7teDEYkIoU-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;autosize=1;resizable=0;fontFamily=Helvetica;fontSize=12;fontColor=#000000;fontStyle=0;labelBackgroundColor=none;strokeWidth=2;" value="&lt;span style=&quot;white-space: nowrap;&quot;&gt;«include»&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="70" x="570" y="332.5" as="geometry" />
+        </mxCell>
+        <mxCell id="s1L3LmQ3Qs7teDEYkIoU-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;autosize=1;resizable=0;fontFamily=Helvetica;fontSize=12;fontColor=#000000;fontStyle=0;labelBackgroundColor=none;strokeWidth=2;" value="&lt;span style=&quot;white-space: nowrap;&quot;&gt;«include»&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="70" x="570" y="780" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Вариативность поиска" id="1">
+    <mxGraphModel dx="1886" dy="1154" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="500" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="UC-2" parent="1" style="ellipse;html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=14;strokeColor=#000000;fillColor=none;fontColor=#000000;strokeWidth=2;" value="UC-2&lt;br&gt;Поиск объекта Марса" vertex="1">
+          <mxGeometry height="76" width="190" x="405" y="95" as="geometry" />
+        </mxCell>
+        <mxCell id="UC-2A" parent="1" style="ellipse;html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=14;strokeColor=#000000;fillColor=none;fontColor=#000000;strokeWidth=2;" value="UC-2A&lt;br&gt;Поиск по имени / типу" vertex="1">
+          <mxGeometry height="76" width="190" x="100" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="UC-2A" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=12;labelBackgroundColor=#ffffff;endArrow=block;endFill=0;strokeWidth=2;" target="UC-2" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="310" y="338" />
+              <mxPoint x="310" y="133" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="UC-2B" parent="1" style="ellipse;html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=14;strokeColor=#000000;fillColor=none;fontColor=#000000;strokeWidth=2;" value="UC-2B&lt;br&gt;Поиск по координатам" vertex="1">
+          <mxGeometry height="76" width="190" x="405" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="UC-2B" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=12;labelBackgroundColor=#ffffff;endArrow=block;endFill=0;strokeWidth=2;" target="UC-2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="UC-2C" parent="1" style="ellipse;html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=14;strokeColor=#000000;fillColor=none;fontColor=#000000;strokeWidth=2;" value="UC-2C&lt;br&gt;Поиск по региону / слою" vertex="1">
+          <mxGeometry height="76" width="190" x="710" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" source="UC-2C" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=12;labelBackgroundColor=#ffffff;endArrow=block;endFill=0;strokeWidth=2;" target="UC-2" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="690" y="338" />
+              <mxPoint x="690" y="133" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Администратор" id="2">
+    <mxGraphModel dx="1690" dy="1034" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="650" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="a" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=14;strokeColor=#000000;fillColor=none;fontColor=#000000;" value="Администратор" vertex="1">
+          <mxGeometry height="65" width="40" x="65" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="UC-7" parent="1" style="ellipse;html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=14;strokeColor=#000000;fillColor=none;fontColor=#000000;" value="UC-7&lt;br&gt;«CRUD»&lt;br&gt;Управление объектами Марса" vertex="1">
+          <mxGeometry height="139" width="280" x="330" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=12;labelBackgroundColor=#ffffff;endArrow=none;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="UC-7" value="">
+          <mxGeometry relative="1" x="-0.0391" as="geometry">
+            <Array as="points">
+              <mxPoint x="240" y="300" />
+              <mxPoint x="240" y="149.5" />
+            </Array>
+            <mxPoint x="110" y="300" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="UC-8" parent="1" style="ellipse;html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=14;strokeColor=#000000;fillColor=none;fontColor=#000000;" value="UC-8&lt;br&gt;«CRUD»&lt;br&gt;Управление справочными статьями" vertex="1">
+          <mxGeometry height="139" width="280" x="330" y="241" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=12;labelBackgroundColor=#ffffff;endArrow=none;" target="UC-8" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="110" y="310" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="UC-9" parent="1" style="ellipse;html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=14;strokeColor=#000000;fillColor=none;fontColor=#000000;" value="UC-9&lt;br&gt;«CRUD»&lt;br&gt;Управление пользователями" vertex="1">
+          <mxGeometry height="139" width="280" x="330" y="402" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=12;labelBackgroundColor=#ffffff;endArrow=none;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="UC-9" value="">
+          <mxGeometry relative="1" x="-0.0094" as="geometry">
+            <Array as="points">
+              <mxPoint x="240" y="320" />
+              <mxPoint x="240" y="470" />
+              <mxPoint x="330" y="470" />
+            </Array>
+            <mxPoint x="110" y="320" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
